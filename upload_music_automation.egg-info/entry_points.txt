@@ -1,0 +1,2 @@
+[console_scripts]
+music-automation = src.cli:main

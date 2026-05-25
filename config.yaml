@@ -1,0 +1,24 @@
+genres:
+  - Funk
+  - Soul
+  - Disco
+  - "R&B"
+genre_rotation: round_robin
+album_genre: Funk
+seed_persona_genre: Soul
+track_count: 8
+ollama_base_url: http://localhost:11434
+ollama_model: gemma4:e4b
+suno_base_url: https://api.sunoapi.org
+suno_model: V5
+callback_host: 127.0.0.1
+callback_port: 8765
+poll_interval_seconds: 30
+poll_max_attempts: 20
+prefer_first_variant: true
+persona_path: state/persona.json
+output_dir: output/albums
+distrokid_browser_dir: .distrokid-browser
+distrokid_headless: false
+auto_submit: false
+vocalist_style: "consistent soulful male vocalist, warm tone, expressive phrasing"
